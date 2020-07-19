@@ -1,0 +1,1 @@
+The global module defines words that are always available in a Forthic application.
